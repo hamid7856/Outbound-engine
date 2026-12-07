@@ -1,0 +1,2 @@
+domain,tech,detected_on,evidence,source,is_shopify,also_uses,switched_from
+payscale.com,zendesk,2026-12-07,dns:help.payscale.com->payscale1.ssl.zendesk.com,tranco,no,,
